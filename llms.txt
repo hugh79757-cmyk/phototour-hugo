@@ -1,0 +1,16 @@
+# Photo Tour Guide SEO/GEO information
+# Site: https://phototour.techpawz.com/
+
+## Site topic
+Discover photogenic destinations and photography tours. Get composition tips, best seasons, and route guides.
+
+## Main paths
+- / : Home
+- /posts/ : All posts
+- /sitemap.xml : All post URLs and modification dates
+- /index.xml : RSS feed
+
+## SEO/GEO metadata
+- Home: WebSite + Organization JSON-LD, meta description, og:image fallback
+- Posts: Article + BreadcrumbList JSON-LD
+- Default image: /og-default.jpg
